@@ -18,7 +18,7 @@ This project is a demonstration of Apache Airflow for orchestrating and scheduli
 ### Steps
 1. Clone the repository:
     ```sh
-    git clone https://github.com/yourusername/airflow-demo.git
+    git clone https://github.com/leandroszikora/airflow-demo.git
     cd airflow-demo
     ```
 
